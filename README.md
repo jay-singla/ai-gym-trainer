@@ -60,7 +60,7 @@ also ask for a specific difficulty or a specific named exercise.
 
 ```bash
 git clone <your-repo-url>
-cd "Yoga AI chatbot"
+cd "AI Gym Trainer"
 
 python -m venv .venv
 
